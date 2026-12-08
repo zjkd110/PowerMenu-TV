@@ -148,6 +148,16 @@
     <public type="string" name="accessibility_enable_title" id="0x7f050038" />
     <public type="string" name="accessibility_enable_message" id="0x7f050039" />
     <public type="string" name="accessibility_service_starting" id="0x7f05003a" />
+    <public type="string" name="settings_default_focus" id="0x7f05003b" />
+    <public type="string" name="default_focus_key" id="0x7f05003c" />
+    <public type="string" name="default_focus_reboot" id="0x7f05003d" />
+    <public type="string" name="default_focus_power_off" id="0x7f05003e" />
+    <public type="string" name="default_focus_hot_reboot" id="0x7f05003f" />
+    <public type="string" name="default_focus_boot_loader" id="0x7f050040" />
+    <public type="string" name="default_focus_recovery" id="0x7f050041" />
+    <public type="string" name="default_focus_sleep" id="0x7f050042" />
+    <public type="string" name="default_focus_system_power_menu" id="0x7f050043" />
+    <public type="string" name="default_focus_settings" id="0x7f050044" />
     <public type="style" name="DialogDarkStyle" id="0x7f060000" />
     <public type="style" name="DialogLightStyle" id="0x7f060001" />
     <public type="style" name="ActionBarStyle" id="0x7f060002" />
@@ -161,6 +171,8 @@
     <public type="array" name="command_recovery" id="0x7f070003" />
     <public type="array" name="icon_theme_array" id="0x7f070004" />
     <public type="array" name="icon_theme_array_values" id="0x7f070005" />
+    <public type="array" name="default_focus_array" id="0x7f070006" />
+    <public type="array" name="default_focus_array_values" id="0x7f070007" />
     <public type="color" name="color_background_dialog_dark" id="0x7f080000" />
     <public type="color" name="color_background_dialog_light" id="0x7f080001" />
     <public type="color" name="color_background_icon_dark" id="0x7f080002" />
@@ -212,4 +224,5 @@
     <public type="id" name="layout_system_power_menu" id="0x7f090024" />
     <public type="id" name="img_system_power_menu" id="0x7f090025" />
     <public type="id" name="text_system_power_menu" id="0x7f090026" />
+    <public type="id" name="layout_default_focus" id="0x7f090027" />
 </resources>

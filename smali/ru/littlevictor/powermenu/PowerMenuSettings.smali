@@ -253,6 +253,111 @@
     goto/16 :goto_0
 .end method
 
+.method private showDefaultFocusDialog()V
+    .locals 8
+
+    iget-object v0, p0, Lru/littlevictor/powermenu/PowerMenuSettings;->i:Landroid/content/SharedPreferences;
+
+    const v1, 0x7f05003c
+
+    invoke-virtual {p0, v1}, Lru/littlevictor/powermenu/PowerMenuSettings;->getString(I)Ljava/lang/String;
+
+    move-result-object v1
+
+    const-string v2, "reboot"
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    invoke-virtual {p0}, Lru/littlevictor/powermenu/PowerMenuSettings;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f070006
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v4
+
+    invoke-virtual {p0}, Lru/littlevictor/powermenu/PowerMenuSettings;->getResources()Landroid/content/res/Resources;
+
+    move-result-object v0
+
+    const v1, 0x7f070007
+
+    invoke-virtual {v0, v1}, Landroid/content/res/Resources;->getStringArray(I)[Ljava/lang/String;
+
+    move-result-object v5
+
+    const/4 v6, -0x1
+
+    const/4 v7, 0x0
+
+    :focus_loop
+    array-length v0, v5
+
+    if-ge v7, v0, :focus_loop_done
+
+    aget-object v0, v5, v7
+
+    invoke-virtual {v0, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v0
+
+    if-eqz v0, :focus_loop_next
+
+    move v6, v7
+
+    goto :focus_loop_done
+
+    :focus_loop_next
+    add-int/lit8 v7, v7, 0x1
+
+    goto :focus_loop
+
+    :focus_loop_done
+    new-instance v0, Landroid/app/AlertDialog$Builder;
+
+    iget v1, p0, Lru/littlevictor/powermenu/PowerMenuSettings;->d:I
+
+    invoke-direct {v0, p0, v1}, Landroid/app/AlertDialog$Builder;-><init>(Landroid/content/Context;I)V
+
+    const v1, 0x7f05003b
+
+    invoke-virtual {v0, v1}, Landroid/app/AlertDialog$Builder;->setTitle(I)Landroid/app/AlertDialog$Builder;
+
+    check-cast v4, [Ljava/lang/CharSequence;
+
+    new-instance v1, Lru/littlevictor/powermenu/FocusChoiceListener;
+
+    invoke-direct {v1, p0, v5}, Lru/littlevictor/powermenu/FocusChoiceListener;-><init>(Lru/littlevictor/powermenu/PowerMenuSettings;[Ljava/lang/String;)V
+
+    invoke-virtual {v0, v4, v6, v1}, Landroid/app/AlertDialog$Builder;->setSingleChoiceItems([Ljava/lang/CharSequence;ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    const v1, 0x7f050017
+
+    const/4 v2, 0x0
+
+    invoke-virtual {v0, v1, v2}, Landroid/app/AlertDialog$Builder;->setPositiveButton(ILandroid/content/DialogInterface$OnClickListener;)Landroid/app/AlertDialog$Builder;
+
+    const/4 v1, 0x1
+
+    invoke-virtual {v0, v1}, Landroid/app/AlertDialog$Builder;->setCancelable(Z)Landroid/app/AlertDialog$Builder;
+
+    invoke-virtual {v0}, Landroid/app/AlertDialog$Builder;->create()Landroid/app/AlertDialog;
+
+    move-result-object v0
+
+    iput-object v0, p0, Lru/littlevictor/powermenu/PowerMenuSettings;->h:Landroid/app/AlertDialog;
+
+    invoke-virtual {v0}, Landroid/app/AlertDialog;->show()V
+
+    invoke-static {v0}, Lru/littlevictor/powermenu/DialogFix;->applyDialogBackground(Landroid/app/Dialog;)V
+
+    return-void
+.end method
+
 .method static synthetic b(Lru/littlevictor/powermenu/PowerMenuSettings;)Landroid/content/SharedPreferences;
     .locals 1
 
@@ -827,6 +932,11 @@
 
     goto/16 :goto_0
 
+    :sswitch_10
+    invoke-direct {p0}, Lru/littlevictor/powermenu/PowerMenuSettings;->showDefaultFocusDialog()V
+
+    goto/16 :goto_0
+
     :sswitch_data_0
     .sparse-switch
         0x7f090000 -> :sswitch_0
@@ -839,6 +949,7 @@
         0x7f09001c -> :sswitch_6
         0x7f09001e -> :sswitch_7
         0x7f090020 -> :sswitch_8
+        0x7f090027 -> :sswitch_10
     .end sparse-switch
 .end method
 

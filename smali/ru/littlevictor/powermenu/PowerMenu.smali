@@ -956,19 +956,6 @@
     invoke-virtual {v0, v6}, Landroid/widget/LinearLayout;->setFocusable(Z)V
 
     :cond_2
-    if-eqz v1, :cond_reboot_focus_done
-
-    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
-
-    new-instance v2, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;
-
-    invoke-direct {v2, v0}, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;-><init>(Landroid/view/View;)V
-
-    const-wide/16 v12, 0xc8
-
-    invoke-virtual {v0, v2, v12, v13}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
-
-    :cond_reboot_focus_done
     const v0, 0x7f090005
 
     invoke-virtual {p0, v0}, Lru/littlevictor/powermenu/PowerMenu;->findViewById(I)Landroid/view/View;
@@ -1137,6 +1124,22 @@
     invoke-direct {p0}, Lru/littlevictor/powermenu/PowerMenu;->applyRestrictedMode()V
 
     :cond_restricted_done
+    new-instance v0, Landroid/os/Handler;
+
+    invoke-static {}, Landroid/os/Looper;->getMainLooper()Landroid/os/Looper;
+
+    move-result-object v1
+
+    invoke-direct {v0, v1}, Landroid/os/Handler;-><init>(Landroid/os/Looper;)V
+
+    new-instance v1, Lru/littlevictor/powermenu/DefaultFocusRunnable;
+
+    invoke-direct {v1, p0}, Lru/littlevictor/powermenu/DefaultFocusRunnable;-><init>(Lru/littlevictor/powermenu/PowerMenu;)V
+
+    const-wide/16 v2, 0x12c
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/os/Handler;->postDelayed(Ljava/lang/Runnable;J)Z
+
     :goto_3
     return-void
 
@@ -1447,6 +1450,263 @@
     .end packed-switch
 .end method
 
+.method private focusView(I)Z
+    .locals 4
+
+    invoke-virtual {p0, p1}, Lru/littlevictor/powermenu/PowerMenu;->findViewById(I)Landroid/view/View;
+
+    move-result-object v0
+
+    if-eqz v0, :cond_focus_false
+
+    invoke-virtual {v0}, Landroid/view/View;->getVisibility()I
+
+    move-result v1
+
+    if-nez v1, :cond_focus_false
+
+    invoke-virtual {v0}, Landroid/view/View;->isShown()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_focus_false
+
+    invoke-virtual {v0}, Landroid/view/View;->getAlpha()F
+
+    move-result v1
+
+    const/4 v2, 0x0
+
+    cmpg-float v3, v1, v2
+
+    if-lez v3, :cond_focus_false
+
+    new-instance v2, Landroid/graphics/Rect;
+
+    invoke-direct {v2}, Landroid/graphics/Rect;-><init>()V
+
+    invoke-virtual {v0, v2}, Landroid/view/View;->getGlobalVisibleRect(Landroid/graphics/Rect;)Z
+
+    move-result v1
+
+    if-eqz v1, :cond_focus_false
+
+    invoke-virtual {v0}, Landroid/view/View;->isFocusable()Z
+
+    move-result v1
+
+    if-eqz v1, :cond_focus_false
+
+    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
+
+    new-instance v1, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;
+
+    invoke-direct {v1, v0}, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;-><init>(Landroid/view/View;)V
+
+    const-wide/16 v2, 0xc8
+
+    invoke-virtual {v0, v1, v2, v3}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
+
+    const/4 v0, 0x1
+
+    return v0
+
+    :cond_focus_false
+    const/4 v0, 0x0
+
+    return v0
+.end method
+
+.method public applyDefaultFocus()V
+    .locals 7
+
+    iget-object v0, p0, Lru/littlevictor/powermenu/PowerMenu;->p:Landroid/content/SharedPreferences;
+
+    const-string v1, "default_focus"
+
+    const-string v2, "reboot"
+
+    invoke-interface {v0, v1, v2}, Landroid/content/SharedPreferences;->getString(Ljava/lang/String;Ljava/lang/String;)Ljava/lang/String;
+
+    move-result-object v3
+
+    const/4 v4, 0x0
+
+    const-string v5, "power_off"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_reboot
+
+    const v4, 0x7f090000
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_reboot
+    const-string v5, "reboot"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_hot
+
+    const v4, 0x7f090001
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_hot
+    const-string v5, "hot_reboot"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_boot
+
+    const v4, 0x7f090005
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_boot
+    const-string v5, "boot_loader"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_recovery
+
+    const v4, 0x7f09000c
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_recovery
+    const-string v5, "recovery"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_sleep
+
+    const v4, 0x7f090002
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_sleep
+    const-string v5, "sleep"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_system
+
+    const v4, 0x7f09000f
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_system
+    const-string v5, "system_power_menu"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :cond_focus_check_settings
+
+    const v4, 0x7f090024
+
+    goto :goto_focus_mapped
+
+    :cond_focus_check_settings
+    const-string v5, "settings"
+
+    invoke-virtual {v5, v3}, Ljava/lang/String;->equals(Ljava/lang/Object;)Z
+
+    move-result v6
+
+    if-eqz v6, :goto_focus_fallback
+
+    const v4, 0x7f090023
+
+    :goto_focus_mapped
+    if-eqz v4, :goto_focus_fallback
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    :goto_focus_fallback
+    const v4, 0x7f090024
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f090001
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f090000
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f090005
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f09000c
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f090002
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f09000f
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    move-result v0
+
+    if-nez v0, :goto_focus_done
+
+    const v4, 0x7f090023
+
+    invoke-direct {p0, v4}, Lru/littlevictor/powermenu/PowerMenu;->focusView(I)Z
+
+    :goto_focus_done
+    return-void
+.end method
+
 .method private hideView(I)V
     .locals 2
 
@@ -1528,16 +1788,6 @@
     invoke-virtual {v2, v3}, Landroid/view/View;->setNextFocusUpId(I)V
 
     invoke-virtual {v2, v3}, Landroid/view/View;->setNextFocusDownId(I)V
-
-    invoke-virtual {v0}, Landroid/view/View;->requestFocus()Z
-
-    new-instance v3, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;
-
-    invoke-direct {v3, v0}, Lru/littlevictor/powermenu/DialogFix$FocusRunnable;-><init>(Landroid/view/View;)V
-
-    const-wide/16 v4, 0xc8
-
-    invoke-virtual {v0, v3, v4, v5}, Landroid/view/View;->postDelayed(Ljava/lang/Runnable;J)Z
 
     invoke-direct {p0}, Lru/littlevictor/powermenu/PowerMenu;->showRestrictedNoticeIfNeeded()V
 

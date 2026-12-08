@@ -33,4 +33,24 @@
         <item>2</item>
         <item>3</item>
     </string-array>
+    <string-array name="default_focus_array">
+        <item>@string/default_focus_reboot</item>
+        <item>@string/default_focus_power_off</item>
+        <item>@string/default_focus_hot_reboot</item>
+        <item>@string/default_focus_boot_loader</item>
+        <item>@string/default_focus_recovery</item>
+        <item>@string/default_focus_sleep</item>
+        <item>@string/default_focus_system_power_menu</item>
+        <item>@string/default_focus_settings</item>
+    </string-array>
+    <string-array name="default_focus_array_values">
+        <item>reboot</item>
+        <item>power_off</item>
+        <item>hot_reboot</item>
+        <item>boot_loader</item>
+        <item>recovery</item>
+        <item>sleep</item>
+        <item>system_power_menu</item>
+        <item>settings</item>
+    </string-array>
 </resources>

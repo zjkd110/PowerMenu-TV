@@ -30,4 +30,14 @@
     <string name="accessibility_enable_title">Нужны специальные возможности</string>
     <string name="accessibility_enable_message">Для открытия системного меню питания нужно включить службу специальных возможностей. Перейти в настройки?</string>
     <string name="accessibility_service_starting">Служба специальных возможностей запускается. Подождите немного.</string>
+    <string name="settings_default_focus">Фокус при запуске</string>
+    <string name="default_focus_key">default_focus</string>
+    <string name="default_focus_reboot">Перезагрузка (по умолчанию)</string>
+    <string name="default_focus_power_off">Выключение</string>
+    <string name="default_focus_hot_reboot">Мягкая перезагрузка</string>
+    <string name="default_focus_boot_loader">Загрузчик</string>
+    <string name="default_focus_recovery">Рекавери</string>
+    <string name="default_focus_sleep">Выключить экран</string>
+    <string name="default_focus_system_power_menu">Системное меню питания</string>
+    <string name="default_focus_settings">Настройки</string>
 </resources>

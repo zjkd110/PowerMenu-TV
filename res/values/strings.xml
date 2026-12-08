@@ -59,4 +59,14 @@
     <string name="accessibility_enable_title">需要开启无障碍</string>
     <string name="accessibility_enable_message">打开系统电源菜单需要启用本应用的无障碍服务。是否现在前往设置开启？</string>
     <string name="accessibility_service_starting">无障碍服务正在启动，请稍后再试。</string>
+    <string name="settings_default_focus">启动默认焦点</string>
+    <string name="default_focus_key">default_focus</string>
+    <string name="default_focus_reboot">重启（默认）</string>
+    <string name="default_focus_power_off">关闭电源</string>
+    <string name="default_focus_hot_reboot">快速重启</string>
+    <string name="default_focus_boot_loader">重启到引导模式</string>
+    <string name="default_focus_recovery">重启到恢复模式</string>
+    <string name="default_focus_sleep">关屏</string>
+    <string name="default_focus_system_power_menu">系统电源菜单</string>
+    <string name="default_focus_settings">设置</string>
 </resources>
