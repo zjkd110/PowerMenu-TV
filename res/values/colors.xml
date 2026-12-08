@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="color_background_dialog_dark">#80333333</color>
+    <color name="color_background_dialog_light">#80eeeeee</color>
+    <color name="color_background_icon_dark">#30ffffff</color>
+    <color name="color_background_icon_light">#80000000</color>
+    <color name="color_background_primary_dark_selected">#30ffffff</color>
+    <color name="color_background_primary_light_selected">#30000000</color>
+    <color name="color_boot_loader">#ff00c617</color>
+    <color name="color_hot_reboot">#ffff8c00</color>
+    <color name="color_power_off">#ffe00000</color>
+    <color name="color_reboot">#ff0094ff</color>
+    <color name="color_recovery">#ffbb00ff</color>
+    <color name="color_sleep">#ff7400ff</color>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="apm_boot_loader">Загрузчик</string>
+    <string name="apm_hot_reboot">Мягкая перезагрузка</string>
+    <string name="apm_power_off">Выключение</string>
+    <string name="apm_reboot">Перезагрузка</string>
+    <string name="apm_recovery">Рекавери (TWRP)</string>
+    <string name="apm_sleep">Выключить экран</string>
+    <string name="app_name">Меню питания</string>
+    <string name="btn_cancel">ОТМЕНА</string>
+    <string name="command_settings">Настройки команд</string>
+    <string name="confirm_dialog_title">Подтвердите действие</string>
+    <string name="icon_theme_0">Круглые цветные</string>
+    <string name="icon_theme_1">Квадратные цветные</string>
+    <string name="icon_theme_2">Круглые ч/б</string>
+    <string name="icon_theme_3">Квадратные ч/б</string>
+    <string name="preference_category_editable">ИЗМЕНЯЕМЫЕ</string>
+    <string name="preference_category_not_editable">НЕИЗМЕНЯЕМЫЕ</string>
+    <string name="root_dialog_message">Это устройство не поддерживает доступ суперпользователя.</string>
+    <string name="root_dialog_title">ROOT недоступен</string>
+    <string name="settings_dark_theme">Использовать тёмную тему</string>
+    <string name="settings_icon_theme">Стиль значков</string>
+    <string name="settings_show_confirm">Подтверждать действия</string>
+    <string name="settings_title">Настройки меню</string>
+    <string name="apm_system_power_menu">Системное меню питания</string>
+    <string name="restricted_mode_title">Ограниченный режим</string>
+    <string name="restricted_mode_message">Root не обнаружен. Действия выключения и перезагрузки скрыты. Используйте системное меню питания.</string>
+    <string name="accessibility_power_dialog_desc">Позволяет открыть системное меню питания без Root. Данные не собираются.</string>
+    <string name="accessibility_settings_unavailable">Настройки специальных возможностей не найдены. Откройте их вручную.</string>
+    <string name="accessibility_enable_title">Нужны специальные возможности</string>
+    <string name="accessibility_enable_message">Для открытия системного меню питания нужно включить службу специальных возможностей. Перейти в настройки?</string>
+    <string name="accessibility_service_starting">Служба специальных возможностей запускается. Подождите немного.</string>
+</resources>

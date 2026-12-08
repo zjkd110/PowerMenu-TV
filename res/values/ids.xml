@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item type="id" name="layout_power_off" />
+    <item type="id" name="layout_reboot" />
+    <item type="id" name="layout_recovery" />
+    <item type="id" name="img_power_off" />
+    <item type="id" name="text_power_off" />
+    <item type="id" name="layout_hot_reboot" />
+    <item type="id" name="img_reboot" />
+    <item type="id" name="text_reboot" />
+    <item type="id" name="img_hot_reboot" />
+    <item type="id" name="text_hot_reboot" />
+    <item type="id" name="img_recovery" />
+    <item type="id" name="text_recovery" />
+    <item type="id" name="layout_boot_loader" />
+    <item type="id" name="img_boot_loader" />
+    <item type="id" name="text_boot_loader" />
+    <item type="id" name="layout_sleep" />
+    <item type="id" name="img_sleep" />
+    <item type="id" name="text_sleep" />
+    <item type="id" name="dialog_title" />
+    <item type="id" name="btn_cancel" />
+    <item type="id" name="text1" />
+    <item type="id" name="btn_radio" />
+    <item type="id" name="layout_command_settings" />
+    <item type="id" name="check_power_off" />
+    <item type="id" name="check_reboot" />
+    <item type="id" name="check_hot_reboot" />
+    <item type="id" name="check_boot_loader" />
+    <item type="id" name="check_recovery" />
+    <item type="id" name="layout_dark_theme" />
+    <item type="id" name="check_sleep" />
+    <item type="id" name="layout_show_confirm" />
+    <item type="id" name="check_dark_theme" />
+    <item type="id" name="layout_icon_theme" />
+    <item type="id" name="check_show_confirm" />
+    <item type="id" name="scrollView" />
+    <item type="id" name="btn_settings" />
+</resources>

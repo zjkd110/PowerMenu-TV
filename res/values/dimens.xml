@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="corner_button_background">2.0dip</dimen>
+    <dimen name="corner_icon_circle">32.0dip</dimen>
+    <dimen name="corner_icon_square">8.0dip</dimen>
+    <dimen name="corner_menu_background">6.0dip</dimen>
+</resources>

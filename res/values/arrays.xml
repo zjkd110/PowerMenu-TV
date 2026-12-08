@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="command_hot_reboot">
+        <item>@string/command_hot_reboot_1</item>
+        <item>@string/command_hot_reboot_2</item>
+        <item>@string/command_hot_reboot_3</item>
+    </string-array>
+    <string-array name="command_power_off">
+        <item>@string/command_power_off_1</item>
+        <item>@string/command_power_off_2</item>
+        <item>@string/command_power_off_3</item>
+    </string-array>
+    <string-array name="command_reboot">
+        <item>@string/command_reboot_1</item>
+        <item>@string/command_reboot_2</item>
+        <item>@string/command_reboot_3</item>
+        <item>@string/command_reboot_4</item>
+    </string-array>
+    <string-array name="command_recovery">
+        <item>@string/command_recovery_1</item>
+        <item>@string/command_recovery_2</item>
+        <item>@string/command_recovery_3</item>
+    </string-array>
+    <string-array name="icon_theme_array">
+        <item>@string/icon_theme_0</item>
+        <item>@string/icon_theme_1</item>
+        <item>@string/icon_theme_2</item>
+        <item>@string/icon_theme_3</item>
+    </string-array>
+    <string-array name="icon_theme_array_values">
+        <item>0</item>
+        <item>1</item>
+        <item>2</item>
+        <item>3</item>
+    </string-array>
+</resources>

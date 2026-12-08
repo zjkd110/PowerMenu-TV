@@ -1,0 +1,21 @@
+# Build outputs
+build/
+build_*/
+signed/
+signed_*/
+*.unsigned.apk
+*.aligned.apk
+*.aligned-signed.apk
+
+# Backup and local test artifacts
+backup/
+verify/
+verify_*/
+*.bak
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

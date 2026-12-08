@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="menu_button_size">54.0dip</dimen>
+    <dimen name="menu_padding">14.0dip</dimen>
+    <dimen name="menu_width">340.0dip</dimen>
+    <dimen name="text_size_normal">24.0sp</dimen>
+    <dimen name="text_size_small">18.0sp</dimen>
+</resources>

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?><manifest xmlns:android="http://schemas.android.com/apk/res/android" android:compileSdkVersion="23" android:compileSdkVersionCodename="6.0-2438415" package="ru.littlevictor.powermenu" platformBuildVersionCode="23" platformBuildVersionName="6.0-2438415">
+    <uses-feature android:name="android.hardware.touchscreen" android:required="false"/>
+    <uses-permission android:name="android.permission.ACCESS_SUPERUSER"/>
+    <application android:allowBackup="false" android:icon="@drawable/ic_launcher" android:label="@string/app_name" android:theme="@style/MenuDarkStyle">
+        <activity android:alwaysRetainTaskState="true" android:banner="@drawable/banner" android:configChanges="keyboardHidden|orientation|screenSize" android:excludeFromRecents="true" android:exported="true" android:label="@string/app_name" android:launchMode="singleInstance" android:name="ru.littlevictor.powermenu.PowerMenu" android:noHistory="true" android:stateNotNeeded="true" android:theme="@style/MenuDarkStyle" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+                <category android:name="android.intent.category.LEANBACK_LAUNCHER"/>
+            </intent-filter>
+            <intent-filter android:priority="-10">
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LEANBACK_SETTINGS"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:excludeFromRecents="true" android:exported="false" android:label="@string/settings_title" android:launchMode="singleInstance" android:name="ru.littlevictor.powermenu.PowerMenuSettings" android:noHistory="true" android:parentActivityName="ru.littlevictor.powermenu.PowerMenu" android:stateNotNeeded="true" android:theme="@style/SettingsDarkStyle" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <activity android:alwaysRetainTaskState="true" android:excludeFromRecents="true" android:exported="false" android:label="@string/command_settings" android:launchMode="singleInstance" android:name="ru.littlevictor.powermenu.PowerCommandSettings" android:noHistory="true" android:parentActivityName="ru.littlevictor.powermenu.PowerMenuSettings" android:stateNotNeeded="true" android:theme="@style/SettingsDarkStyle" android:windowSoftInputMode="stateHidden">
+            <intent-filter>
+                <category android:name="android.intent.category.DEFAULT"/>
+            </intent-filter>
+        </activity>
+        <service android:exported="false" android:label="@string/accessibility_power_dialog_desc" android:name="ru.littlevictor.powermenu.PowerDialogService" android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService"/>
+            </intent-filter>
+            <meta-data android:name="android.accessibilityservice" android:resource="@xml/accessibility_power_dialog"/>
+        </service>
+    </application>
+</manifest>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="DialogDarkStyle" parent="@android:style/Theme.DeviceDefault.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="DialogLightStyle" parent="@android:style/Theme.DeviceDefault.Light.Dialog">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+    <style name="ActionBarStyle" parent="@android:style/Widget.DeviceDefault.ActionBar.Solid">
+        <item name="android:background">@drawable/background_action_bar</item>
+    </style>
+    <style name="MenuDarkStyle" parent="@android:style/Theme.DeviceDefault.Dialog.NoActionBar">
+        <item name="android:windowBackground">@drawable/background_dialog_dark</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/background_activated_menu_dark</item>
+    </style>
+    <style name="MenuLightStyle" parent="@android:style/Theme.DeviceDefault.Light.Dialog.NoActionBar">
+        <item name="android:windowBackground">@drawable/background_dialog_light</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/background_activated_menu_light</item>
+    </style>
+    <style name="SettingsDarkStyle" parent="@android:style/Theme.DeviceDefault">
+        <item name="android:actionBarStyle">@style/ActionBarStyle</item>
+        <item name="android:actionBarSize">48.0dip</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/background_activated_dark</item>
+        <item name="android:homeAsUpIndicator">@drawable/home_as_up_indicator</item>
+    </style>
+    <style name="SettingsLightStyle" parent="@android:style/Theme.DeviceDefault.Light.DarkActionBar">
+        <item name="android:actionBarSize">48.0dip</item>
+        <item name="android:listChoiceBackgroundIndicator">@drawable/background_activated_light</item>
+        <item name="android:homeAsUpIndicator">@drawable/home_as_up_indicator</item>
+    </style>
+</resources>

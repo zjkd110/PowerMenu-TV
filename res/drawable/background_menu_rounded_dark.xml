@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape android:shape="rectangle"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/color_background_primary_dark_selected" />
+    <corners android:topLeftRadius="@dimen/corner_menu_background" android:topRightRadius="@dimen/corner_menu_background" android:bottomLeftRadius="@dimen/corner_menu_background" android:bottomRightRadius="@dimen/corner_menu_background" />
+</shape>

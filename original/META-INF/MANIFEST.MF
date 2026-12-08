@@ -1,0 +1,289 @@
+Manifest-Version: 1.0
+Built-By: Signflinger
+Created-By: Android Gradle 8.0.2
+
+Name: AndroidManifest.xml
+SHA1-Digest: OU5AdWGGLc7eO8141HzGr5tFL/Y=
+
+Name: classes.dex
+SHA1-Digest: lFx088GAmiRtkTuylGeUYMmQAYE=
+
+Name: res/drawable-xhdpi-v4/apm_boot_loader.png
+SHA1-Digest: VsH5ixCFHEsjNOD186DW7Sn3ka0=
+
+Name: res/drawable-xhdpi-v4/apm_hot_reboot.png
+SHA1-Digest: 7EYccF8wXzLbGNceT1Om5wru+oY=
+
+Name: res/drawable-xhdpi-v4/apm_power_off.png
+SHA1-Digest: OZ5ctOeiBXS0XXloj7S4/1eTtGY=
+
+Name: res/drawable-xhdpi-v4/apm_reboot.png
+SHA1-Digest: 0AW7yKNnPd0HymrrucA3++7g2ms=
+
+Name: res/drawable-xhdpi-v4/apm_recovery.png
+SHA1-Digest: CjkO2f4OVaOP44fQDd8JQg3XdAw=
+
+Name: res/drawable-xhdpi-v4/apm_sleep.png
+SHA1-Digest: eOwC6VJLFCPaTfjIQMNmW4/NU2M=
+
+Name: res/drawable-xhdpi-v4/banner.png
+SHA1-Digest: cnoDfbTwlgIkLoAHPRS7+cHOXrM=
+
+Name: res/drawable-xhdpi-v4/home_as_up_indicator.png
+SHA1-Digest: HVJYK7vP8AHVQach/tjabvLQ2nQ=
+
+Name: res/drawable-xhdpi-v4/ic_launcher.png
+SHA1-Digest: wJN24d83+bTLMW4KFhpMUwaxMXM=
+
+Name: res/drawable-xhdpi-v4/power_icon.png
+SHA1-Digest: wJN24d83+bTLMW4KFhpMUwaxMXM=
+
+Name: res/drawable-xxhdpi-v4/apm_boot_loader.png
+SHA1-Digest: 9Gl7drPLdrRU4tOhcOoT8nXNyPI=
+
+Name: res/drawable-xxhdpi-v4/apm_hot_reboot.png
+SHA1-Digest: JNisMypGtxvNFGDzfWr9oT58jX0=
+
+Name: res/drawable-xxhdpi-v4/apm_power_off.png
+SHA1-Digest: teMIk/EcB6e/78Z9puHvuuBy7jQ=
+
+Name: res/drawable-xxhdpi-v4/apm_reboot.png
+SHA1-Digest: AqXC61nKYE1MjwTyNXXDn8BRZYg=
+
+Name: res/drawable-xxhdpi-v4/apm_recovery.png
+SHA1-Digest: 320ZJSUO9kgmKfcgILh341qvOCQ=
+
+Name: res/drawable-xxhdpi-v4/apm_sleep.png
+SHA1-Digest: ydg5+OZ6iR4SelW1dZrKV5o8OUc=
+
+Name: res/drawable-xxhdpi-v4/home_as_up_indicator.png
+SHA1-Digest: DG9vkRc3NriltZp4YER3J5BkLIQ=
+
+Name: res/drawable-xxhdpi-v4/ic_launcher.png
+SHA1-Digest: 0gCoiKgDdC7f5cQy0Jw7T13qWYA=
+
+Name: res/drawable/background_action_bar.xml
+SHA1-Digest: tlx2p3j2GKWcW4LwOVNcVb/gOoQ=
+
+Name: res/drawable/background_activated_dark.xml
+SHA1-Digest: fCDqzC1CL+pdPu0OVqarnf2ow58=
+
+Name: res/drawable/background_activated_light.xml
+SHA1-Digest: /vVxf6rNduEo5rcC2qFXRJJ1FPs=
+
+Name: res/drawable/background_activated_menu_dark.xml
+SHA1-Digest: 0Q3k43rnQLYR6d07I7ER6MagJT4=
+
+Name: res/drawable/background_activated_menu_light.xml
+SHA1-Digest: EFeNP+t3qrcyS3DOpGK9INvAuxc=
+
+Name: res/drawable/background_button_rounded_dark.xml
+SHA1-Digest: ckYlQVMs8j9UXQtWAB7J0NONs88=
+
+Name: res/drawable/background_button_rounded_light.xml
+SHA1-Digest: MXwEOZFnbD6wBYKr/HT1T6vcjOY=
+
+Name: res/drawable/background_circle_boot_loader.xml
+SHA1-Digest: SsNtmA7fVnA7ql3luomzhLv/MMw=
+
+Name: res/drawable/background_circle_dark.xml
+SHA1-Digest: sKV0s+plYYawKVgstv1XB7EWrlk=
+
+Name: res/drawable/background_circle_hot_reboot.xml
+SHA1-Digest: H883q7BqVgzk3T8T6E+prQO+2L8=
+
+Name: res/drawable/background_circle_light.xml
+SHA1-Digest: KG8B2wuEHUluhVhz7QdyndvAKBw=
+
+Name: res/drawable/background_circle_power_off.xml
+SHA1-Digest: qdZzEGSapUnpz5sPVl7bVKgTwrI=
+
+Name: res/drawable/background_circle_reboot.xml
+SHA1-Digest: E7mmDpkULWiJmrfwhxghtnPulzc=
+
+Name: res/drawable/background_circle_recovery.xml
+SHA1-Digest: nAz9HdICoG1mFacbW4RTsSK9LH4=
+
+Name: res/drawable/background_circle_sleep.xml
+SHA1-Digest: IeRiLu2rDSJVwTZ+kItnQ7SLZGo=
+
+Name: res/drawable/background_close_btn.xml
+SHA1-Digest: yyN523+g+Lwu11W0z+0XjXHBJx0=
+
+Name: res/drawable/background_dialog_dark.xml
+SHA1-Digest: DUzQMxO086ot/NavaE3UWUOHbd4=
+
+Name: res/drawable/background_dialog_light.xml
+SHA1-Digest: kF484sEbVgkK8QIcxSR7QRbYW68=
+
+Name: res/drawable/background_menu_rounded_dark.xml
+SHA1-Digest: gPedvd1MmMG6rLlXmUJJEJSUNiY=
+
+Name: res/drawable/background_menu_rounded_light.xml
+SHA1-Digest: kyFt5AvASFmG6EtP1uF+tnb3bp8=
+
+Name: res/drawable/background_square_boot_loader.xml
+SHA1-Digest: HSRZEP/3cvkcT46C7EzI736QF94=
+
+Name: res/drawable/background_square_dark.xml
+SHA1-Digest: yc5UwcGmW9Cgb5WXHpSVx5mg2Ms=
+
+Name: res/drawable/background_square_hot_reboot.xml
+SHA1-Digest: i+hBZAnPxc88bxtZam04dgLD84o=
+
+Name: res/drawable/background_square_light.xml
+SHA1-Digest: UNNDCl9Yj3QK/1Z4FnlH3pGkQoc=
+
+Name: res/drawable/background_square_power_off.xml
+SHA1-Digest: 2NCzp8jI/VZ/bGMSb3tG6s/e+As=
+
+Name: res/drawable/background_square_reboot.xml
+SHA1-Digest: Gu6pNk0Da9Z34shoc44Y8svCvOI=
+
+Name: res/drawable/background_square_recovery.xml
+SHA1-Digest: PF9ZMTxEaJET+UD59OL1OHqiOm4=
+
+Name: res/drawable/background_square_sleep.xml
+SHA1-Digest: NhfXhEoHOTCIF5smQ5gNVefRpjs=
+
+Name: res/drawable/icon_circle_boot_loader_colored.xml
+SHA1-Digest: 8CEsSkx+BpYYMySNHbfA3WzXMwQ=
+
+Name: res/drawable/icon_circle_boot_loader_dark.xml
+SHA1-Digest: FH05LW2HR5ZrNoeUe1u4F/Ybt20=
+
+Name: res/drawable/icon_circle_boot_loader_light.xml
+SHA1-Digest: MNas9Z7z6K5rbNoRReyg1lOYghg=
+
+Name: res/drawable/icon_circle_hot_reboot_colored.xml
+SHA1-Digest: tYok/lG2DUBLJMvilQ1ESMoF0jM=
+
+Name: res/drawable/icon_circle_hot_reboot_dark.xml
+SHA1-Digest: 8vLsHkbAFa4El0q/XSrXVNvs7P4=
+
+Name: res/drawable/icon_circle_hot_reboot_light.xml
+SHA1-Digest: 7Cc85/JV1s2WfSnXHRdcsca9lyk=
+
+Name: res/drawable/icon_circle_power_off_colored.xml
+SHA1-Digest: NMxDZsR7uqQu7QReqngTDmkzYeo=
+
+Name: res/drawable/icon_circle_power_off_dark.xml
+SHA1-Digest: 41vbzKRpLusUmg9epVjldWnOiCM=
+
+Name: res/drawable/icon_circle_power_off_light.xml
+SHA1-Digest: bG0wg+YyP6Sne3YUOZFBpT7QhDE=
+
+Name: res/drawable/icon_circle_reboot_colored.xml
+SHA1-Digest: K53xJeDtcYpyS8wQuBtM5U8di1k=
+
+Name: res/drawable/icon_circle_reboot_dark.xml
+SHA1-Digest: fa5iLeaHKhXW+ms/lt8gVNGkvMs=
+
+Name: res/drawable/icon_circle_reboot_light.xml
+SHA1-Digest: 2xS9D3YvMA7GlHmzwhovnFN0E3E=
+
+Name: res/drawable/icon_circle_recovery_colored.xml
+SHA1-Digest: pzORuewldw3r4Lkoazr6nZ1N2tM=
+
+Name: res/drawable/icon_circle_recovery_dark.xml
+SHA1-Digest: 0Hq3DlDjHI0ddnpLqybMATTle8s=
+
+Name: res/drawable/icon_circle_recovery_light.xml
+SHA1-Digest: zafjRgSviEdYyG8/UjDh3EWk4Zg=
+
+Name: res/drawable/icon_circle_sleep_colored.xml
+SHA1-Digest: ySSQ8WbHVEk3OPCGC1dVc4fGJjw=
+
+Name: res/drawable/icon_circle_sleep_dark.xml
+SHA1-Digest: Ezt8XvrbquYSxNyRhhuC7w4+0Xo=
+
+Name: res/drawable/icon_circle_sleep_light.xml
+SHA1-Digest: 6TPiyLsV2iwR50/eA/tWx2Fqjig=
+
+Name: res/drawable/icon_square_boot_loader_colored.xml
+SHA1-Digest: OGVWp/KtvR/LH4+gXTUxig/HLMM=
+
+Name: res/drawable/icon_square_boot_loader_dark.xml
+SHA1-Digest: +l5OZcIdFV0QpLCfsJW/xLSNYu8=
+
+Name: res/drawable/icon_square_boot_loader_light.xml
+SHA1-Digest: vR85xBIzvZ4dR68FNghlEd+lN00=
+
+Name: res/drawable/icon_square_hot_reboot_colored.xml
+SHA1-Digest: DTSYQHh3ZJdRH12cL2dPa4QWI8k=
+
+Name: res/drawable/icon_square_hot_reboot_dark.xml
+SHA1-Digest: UHCUI1iWOeDYB0AHRIAzkw12nRo=
+
+Name: res/drawable/icon_square_hot_reboot_light.xml
+SHA1-Digest: 11Jz5PsAB0dHN/yJ68YLXkfgdeE=
+
+Name: res/drawable/icon_square_power_off_colored.xml
+SHA1-Digest: EqAbB3PJLA33Rm/kWNlJiKWpU1Y=
+
+Name: res/drawable/icon_square_power_off_dark.xml
+SHA1-Digest: q/Pe+bRLBCy9C09w1GQgYx+e3OQ=
+
+Name: res/drawable/icon_square_power_off_light.xml
+SHA1-Digest: O2kv4ZHdHFkuT3tmNwnOmv7HqI4=
+
+Name: res/drawable/icon_square_reboot_colored.xml
+SHA1-Digest: M0sDxOM9SntwtUrhznKiiauc28w=
+
+Name: res/drawable/icon_square_reboot_dark.xml
+SHA1-Digest: OXKWZC614qaajaOVMmejhlhiKrc=
+
+Name: res/drawable/icon_square_reboot_light.xml
+SHA1-Digest: Tnmy4LESubxM6CH3u7SyFbfdGKE=
+
+Name: res/drawable/icon_square_recovery_colored.xml
+SHA1-Digest: 4wYTYZl/EV+De/c+QR21lAKrJHQ=
+
+Name: res/drawable/icon_square_recovery_dark.xml
+SHA1-Digest: FMR+2bBXCjk3bc7umSKeNPOMDX8=
+
+Name: res/drawable/icon_square_recovery_light.xml
+SHA1-Digest: lKMad3hyQPKvM6Axm05K6KsUCcs=
+
+Name: res/drawable/icon_square_sleep_colored.xml
+SHA1-Digest: 4agy3duDHahN/Ut04F/AsRjHHPg=
+
+Name: res/drawable/icon_square_sleep_dark.xml
+SHA1-Digest: WTx6w3NjxeTaHRahNBTGvo+Y+yo=
+
+Name: res/drawable/icon_square_sleep_light.xml
+SHA1-Digest: fxPRjiN84zAmHTYT0U16sosj3hE=
+
+Name: res/drawable/settings.png
+SHA1-Digest: BlQkK3PViIIyJF+3tPtsuBLpkGE=
+
+Name: res/layout-v17/command_settings.xml
+SHA1-Digest: yHGs1M544tlG7PF/OG7l0QiZxag=
+
+Name: res/layout-v17/dialog_choose_value_cell.xml
+SHA1-Digest: 1eaSlA+Hyc0uT1lBEi5y7TIdkTM=
+
+Name: res/layout-v17/menu_settings.xml
+SHA1-Digest: 6xODAIqH9yxt+JzXHRakMBVFEFI=
+
+Name: res/layout-v17/power_menu.xml
+SHA1-Digest: M1Z5nLJeZ6q4FXfefMDCzKbEMkM=
+
+Name: res/layout/command_settings.xml
+SHA1-Digest: ui2H5Ul6otuMzDEbpFuRCyyTppw=
+
+Name: res/layout/dialog_choose_value.xml
+SHA1-Digest: URXKsUieg7H0XogNc3pJ859OdGU=
+
+Name: res/layout/dialog_choose_value_cell.xml
+SHA1-Digest: BGK4JdyvVql1+9KgBZP+G3H+ruk=
+
+Name: res/layout/menu_settings.xml
+SHA1-Digest: Z/0DPt8VZDg4zQhoDjKv3TL8O48=
+
+Name: res/layout/power_menu.xml
+SHA1-Digest: 0iZA35h9zBGiqK+WwNVYk0WKjtU=
+
+Name: resources.arsc
+SHA1-Digest: mDM7F4dwNgWnxD1aV4eGQ3/WBuo=
+
